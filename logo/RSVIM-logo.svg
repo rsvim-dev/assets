@@ -1,0 +1,84 @@
+<svg version="1.1" height="106" width="106" viewBox="0 0 106 106" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="logo" transform="translate(53, 53)">
+  <g id="gear" stroke="black">
+    <g mask="url(#gear-holes)">
+      <circle r="41.5" fill="none" stroke-width="6" />
+      <use xlink:href="#cogs" stroke-width="3" />
+      <use xlink:href="#mounts" stroke-width="6" />
+      <g fill="#019833" stroke="#019833">
+        <circle r="41.5" fill="none" stroke-width="4" />
+        <use xlink:href="#cogs" stroke-width="1" />
+        <use xlink:href="#mounts" stroke-width="4" />
+      </g>
+    </g>
+    <use xlink:href="#holes" fill="none" />
+  </g>
+  <g id="v" transform="translate(0 5.743263) scale(1.23585 1.14169)" stroke="black">
+    <path id="path3650" fill="#019833" stroke-width="1"
+          d="M -26.5,-27.2 H -6.1 L -4.4,-25.5 V -21 L -6.1,-19.2 H -10.4 L 0,2.8
+             10.4,-19.2 H 6.1 L 4.4,-21 V -25.5 L 6.1,-27.2 H 26.5 L 28.2,-25.5
+             V -21 L 26.5,-19.2 H 25.4 L 5.2,23.5 3.5,24.8 H -3.5 L -5.2,23.5
+             -25.4,-19.2 H -26.5 L -28.2,-21 V -25.5 Z" />
+    <g stroke-width="0.16" fill="#66fe98">
+      <path id="path3636" fill="url(#v-shadow)"
+            d="M -26.1,-26.2 H -6.5 L -5.4,-25.1 V -21.4 L -6.5,-20.2 H -12 L 0,5.2
+               12,-20.2 H 6.5 L 5.4,-21.4 V -25.1 L 6.5,-26.2 H 26.1 L 27.2,-25.1
+               V -21.4 L 26.1,-20.2 H 24.8 L 4.4,22.9 3.2,23.8 H -3.2 L -4.4,22.9
+               -24.8,-20.2 H -26.1 L -27.2,-21.4 V -25.1 Z" />
+      <path id="path3640"
+            d="M -27.2,-21.4 V -25.1 L -26.1,-26.2 H -6.5 L -5.4,-25.1 V -21.4
+               L -6.4,-21.8 H -26.2 Z" />
+      <use xlink:href="#path3640" transform="scale(-1 1)" fill="#45fe02" />
+      <path id="path3638" fill="url(#v-highlight)" d="M -13.6,-21.2 L -12,-20.2 0,5.2 12,-20.2 13.6,-21.2 0,7.6 Z" />
+      <path id="path3622" fill="#019833"
+            d="M -25.6,-25.2 H -7 L -6.4,-24.6 V -21.8 L -7,-21.2 H -13.6 L 0,7.6
+               13.6,-21.2 H 7 L 6.4,-21.8 V -24.6 L 7,-25.2 H 25.6 L 26.2,-24.6
+               V -21.8 L 25.6,-21.2 H 24.2 L 3.6,22.3 2.9,22.8 H -2.9 L -3.6,22.3
+               -24.2,-21.2 H -25.6 L -26.2,-21.8 V -24.6 Z" />
+    </g>
+  </g>
+  <defs>
+    <linearGradient id="v-highlight">
+      <stop offset="50%" stop-color="#66fe98" />
+      <stop offset="50%" stop-color="#45fe02" />
+    </linearGradient>
+    <linearGradient id="v-shadow">
+      <stop offset="50%" stop-color="#017d17" />
+      <stop offset="50%" stop-color="#005d04" />
+    </linearGradient>
+    <g id="holes">
+      <circle id="hole" cy="-38.8" r="3.5" />
+      <use xlink:href="#hole" transform="rotate(72)" />
+      <use xlink:href="#hole" transform="rotate(144)" />
+      <use xlink:href="#hole" transform="rotate(216)" />
+      <use xlink:href="#hole" transform="rotate(288)" />
+    </g>
+    <g id="cogs">
+      <g id="cog-quarter">
+        <polygon id="cog" stroke-linejoin="round" points="43,3 48,0 43,-3" />
+        <use xlink:href="#cog" transform="rotate(11.25)" />
+        <use xlink:href="#cog" transform="rotate(22.5)" />
+        <use xlink:href="#cog" transform="rotate(33.75)" />
+        <use xlink:href="#cog" transform="rotate(45)" />
+        <use xlink:href="#cog" transform="rotate(56.25)" />
+        <use xlink:href="#cog" transform="rotate(67.5)" />
+        <use xlink:href="#cog" transform="rotate(78.75)" />
+      </g>
+      <use xlink:href="#cog-quarter" transform="rotate(90)" />
+      <use xlink:href="#cog-quarter" transform="rotate(180)" />
+      <use xlink:href="#cog-quarter" transform="rotate(270)" />
+    </g>
+    <g id="mounts">
+      <polygon id="mount" stroke-linejoin="round" points="-6,-41 0,-35 6,-41" />
+      <use xlink:href="#mount" transform="rotate(72)" />
+      <use xlink:href="#mount" transform="rotate(144)" />
+      <use xlink:href="#mount" transform="rotate(216)" />
+      <use xlink:href="#mount" transform="rotate(288)" />
+    </g>
+  </defs>
+  <mask id="gear-holes">
+    <rect x="-60" y="-60" width="120" height="120" fill="white"/>
+    <use xlink:href="#holes" fill="black" />
+  </mask>
+</g>
+</svg>
